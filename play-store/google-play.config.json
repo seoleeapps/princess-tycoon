@@ -13,13 +13,16 @@
   "privacyPolicyUrl": "https://www.seorilabs.com/privacy/",
   "storeListing": {
     "appName": {
-      "ko-KR": "왕립 아카데미: 수련생 육성"
+      "ko-KR": "왕립 아카데미: 수련생 육성",
+      "en-US": "Royal Academy: Raise a Trainee"
     },
     "shortDescription": {
-      "ko-KR": "수련생과 배우고 일하고 숲을 탐험하며, 익숙해지면 자동 진행으로 키우는 픽셀 육성 게임"
+      "ko-KR": "수련생과 배우고 일하고 숲을 탐험하며, 익숙해지면 자동 진행으로 키우는 픽셀 육성 게임",
+      "en-US": "A pixel raising sim in Korean. Start by hand, then let auto-run choose each day."
     },
     "fullDescription": {
-      "ko-KR": "왕립 아카데미에 들어온 수련생과 함께 성장해 보세요. 먼저 직접 활동하며 목표와 성장 방향을 익히고, 익숙해지면 자동 진행을 선택할 수 있습니다.\n\n■ 직접 익힌 뒤 자동으로 성장\n· 처음에는 활동을 직접 골라 실행합니다. 첫 시즌 심사와 다음에 할 일을 홈에서 안내해 줍니다.\n· 학문, 무예, 예술, 리더십 등 8가지 성장 방향과 안전 규칙을 계획 탭에서 정할 수 있습니다.\n· 자동 진행을 켜면 수련생이 성장 방향과 기력, 스트레스, 골드에 맞춰 배우고 일하고 쉽니다. 지금 무엇을 하고 왜 골랐는지도 볼 수 있습니다.\n\n■ 장면으로 만나는 모험\n· 숲과 동굴, 유적 등에서 탐사와 만남, 전투가 펼쳐지는 모습을 볼 수 있습니다.\n· 새롭게 그린 수련생과 배경, 픽셀 애니메이션이 모험과 일상에 움직임을 더합니다.\n· 장비를 바꾸면 수련생의 모습도 바뀝니다. 모션 줄이기도 지원합니다.\n\n■ 차근차근 열리는 아카데미\n· 처음에는 홈과 활동만 보입니다. 활동과 시즌 심사를 거치면 계획, 성장, 기록, 월드, 상점이 하나씩 열립니다.\n· 다음에 무엇이 열리는지 미리 알려 줘서 천천히 익힐 수 있습니다.\n\n■ 다양한 활동과 도전\n· 학습 15종, 아르바이트 11종, 휴식 4종, 모험 5종, 시험·대회 8종, 모두 43가지 활동\n· 숲과 동굴, 유적을 탐사하는 3단계 원정과 라이벌과 겨루는 리그\n· 시즌 심사로 얻는 진로 칭호 38종, 장비와 선물 21종, 선택이 남는 이벤트 26종\n\n■ 선택한 자동 진행과 오프라인 정산\n· 자동 진행을 켜 두면 게임을 닫은 동안에도 성장합니다. 돌아왔을 때 정산할 내용이 있으면 정산 버튼으로 결과를 확인할 수 있습니다.\n· 자동 진행은 언제든 일시정지할 수 있습니다.\n\n■ 광고와 결제 없이\n· 광고와 인앱 결제가 없습니다. 인터넷 연결 없이 플레이할 수 있고, 진행 기록은 기기 안에만 저장됩니다.\n\n문의: cs@seorilabs.com"
+      "ko-KR": "왕립 아카데미에 들어온 수련생과 함께 성장해 보세요. 먼저 직접 활동하며 목표와 성장 방향을 익히고, 익숙해지면 자동 진행을 선택할 수 있습니다.\n\n■ 직접 익힌 뒤 자동으로 성장\n· 처음에는 활동을 직접 골라 실행합니다. 첫 시즌 심사와 다음에 할 일을 홈에서 안내해 줍니다.\n· 학문, 무예, 예술, 리더십 등 8가지 성장 방향과 안전 규칙을 계획 탭에서 정할 수 있습니다.\n· 자동 진행을 켜면 수련생이 성장 방향과 기력, 스트레스, 골드에 맞춰 배우고 일하고 쉽니다. 지금 무엇을 하고 왜 골랐는지도 볼 수 있습니다.\n\n■ 장면으로 만나는 모험\n· 숲과 동굴, 유적 등에서 탐사와 만남, 전투가 펼쳐지는 모습을 볼 수 있습니다.\n· 새롭게 그린 수련생과 배경, 픽셀 애니메이션이 모험과 일상에 움직임을 더합니다.\n· 장비를 바꾸면 수련생의 모습도 바뀝니다. 모션 줄이기도 지원합니다.\n\n■ 차근차근 열리는 아카데미\n· 처음에는 홈과 활동만 보입니다. 활동과 시즌 심사를 거치면 계획, 성장, 기록, 월드, 상점이 하나씩 열립니다.\n· 다음에 무엇이 열리는지 미리 알려 줘서 천천히 익힐 수 있습니다.\n\n■ 다양한 활동과 도전\n· 학습 15종, 아르바이트 11종, 휴식 4종, 모험 5종, 시험·대회 8종, 모두 43가지 활동\n· 숲과 동굴, 유적을 탐사하는 3단계 원정과 라이벌과 겨루는 리그\n· 시즌 심사로 얻는 진로 칭호 38종, 장비와 선물 21종, 선택이 남는 이벤트 26종\n\n■ 선택한 자동 진행과 오프라인 정산\n· 자동 진행을 켜 두면 게임을 닫은 동안에도 성장합니다. 돌아왔을 때 정산할 내용이 있으면 정산 버튼으로 결과를 확인할 수 있습니다.\n· 자동 진행은 언제든 일시정지할 수 있습니다.\n\n■ 광고와 결제 없이\n· 광고와 인앱 결제가 없습니다. 인터넷 연결 없이 플레이할 수 있고, 진행 기록은 기기 안에만 저장됩니다.\n\n문의: cs@seorilabs.com",
+      "en-US": "This game is in Korean only. Menus, events and results have no English text.\n\nA new trainee has arrived at the Royal Academy. Run the first activities yourself to learn what each one does. When you are ready, pick a direction, switch on auto-run and watch the trainee decide how to spend each day.\n\n■ Learn by hand, then let go\n· You start by choosing activities yourself. The home screen shows the first season review and what to do next.\n· Choose one of eight directions, such as scholarship, martial arts, art or leadership, and set safety rules on the plan tab.\n· With auto-run on, the trainee studies, works and rests to suit that direction, energy, stress and gold. You can see what is happening and why it was chosen.\n\n■ Watch the adventure\n· Exploration, encounters and battles play out as animated scenes in forests, caves and ruins.\n· Change the gear and the trainee's look changes too. A reduced motion setting is included.\n\n■ Menus open one at a time\n· You begin with only the home and activity screens. Planning, growth, records, the world and the shop open as you complete activities and season reviews.\n\n■ Plenty to do\n· 43 activities: 15 studies, 11 part-time jobs, 4 ways to rest, 5 adventures and 8 exams and contests\n· Three-stage expeditions and a league against rivals\n· 38 career titles, 21 pieces of gear and gifts, and 26 events with choices\n\n■ Progress while you are away\n· If you leave auto-run on, the trainee keeps growing while the game is closed. Collect the results when you return.\n· You can pause auto-run at any time.\n\n■ No ads, no purchases\n· The game has no ads and no in-app purchases. It plays offline, and your progress is stored only on your device.\n\nContact: cs@seorilabs.com"
     }
   },
   "assets": {
@@ -61,5 +64,62 @@
     "appAccess": "all functionality available without special access",
     "koreaDistribution": "yes",
     "koreaGameRating": "IARC를 통한 GRAC 전체이용가(2026-11-06)"
-  }
+  },
+  "listingExceptions": [
+    {
+      "item": "languages/ja",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/zh-Hans",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/zh-Hant",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/de",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/fr",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/es",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/pt-BR",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/it",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "promo-video",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 홍보영상은 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "search/tags",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 스토어 태그는 다음 앱 버전에서 확인해 기록",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "questionnaire",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 앱 콘텐츠 설문 상태는 다음 앱 버전에서 확인",
+      "approvedAt": "2027-01-01"
+    }
+  ]
 }

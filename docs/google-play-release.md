@@ -8,7 +8,7 @@
 |---|---|
 | 개발자 계정 | Seolee Apps, 개인 계정, ID `5547060480954653351` |
 | 패키지 | `com.seoleeapps.princesstycoon` |
-| 스토어 이름 | 왕립 아카데미: 수련생 육성 (ko-KR) |
+| 스토어 이름 | 왕립 아카데미: 수련생 육성 (ko-KR), Royal Academy: Raise a Trainee (en-US). 게임은 한국어만 지원하며 영어 소개 첫 줄에 적는다 |
 | 국가 | 대한민국 |
 | 가격·수익화 | 무료, 광고·인앱 결제 없음 |
 | 대상 API·최소 API | 36 · 24(`godot/export_presets.cfg`에 명시) |
