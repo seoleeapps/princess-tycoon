@@ -64,5 +64,62 @@
     "appAccess": "all functionality available without special access",
     "koreaDistribution": "yes",
     "koreaGameRating": "IARC를 통한 GRAC 전체이용가(2026-11-06)"
-  }
+  },
+  "listingExceptions": [
+    {
+      "item": "languages/ja",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/zh-Hans",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/zh-Hant",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/de",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/fr",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/es",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/pt-BR",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "languages/it",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 이 언어는 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "promo-video",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 홍보영상은 다음 앱 버전에서 추가",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "search/tags",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 스토어 태그는 다음 앱 버전에서 확인해 기록",
+      "approvedAt": "2027-01-01"
+    },
+    {
+      "item": "questionnaire",
+      "reason": "영어 소개가 없어 한국어로 보이던 등록정보 수정. 앱 콘텐츠 설문 상태는 다음 앱 버전에서 확인",
+      "approvedAt": "2027-01-01"
+    }
+  ]
 }
